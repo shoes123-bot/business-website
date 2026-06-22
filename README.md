@@ -1,2 +1,2 @@
-# business-website
-Simple and user friendly business website
+# pdf-converter
+Simple text to pdf converter
